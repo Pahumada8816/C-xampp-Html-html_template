@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Joyería Elegante - Lujo y Distinción</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Redes Sociales Flotantes -->
+    <div class="social-sidebar">
+        <a href="https://www.instagram.com" target="_blank" class="social-icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com" target="_blank" class="social-icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/56938934201" target="_blank" class="social-icon whatsapp" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.tiktok.com" target="_blank" class="social-icon tiktok" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+
+    <!-- Carrito de Compras Flotante -->
+    <div class="cart-icon" onclick="toggleCart()">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Joyería Elegante</h1>
+            <p class="hero-subtitle">Donde el lujo se encuentra con la distinción</p>
+            <div class="hero-divider"></div>
+            <p class="hero-description">Descubre nuestra exclusiva colección de joyas diseñadas para momentos especiales</p>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Productos Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Colección</h2>
+            <div class="products-grid">
+                
+                <!-- Producto 1 -->
+                <div class="product-card" data-product-id="ring-gold">
+                    <div class="product-image-wrapper">
+                        <img src="public/assets/anillo_oro.jpg" alt="Anillo de Oro con Diamantes" class="product-image">
+                        <div class="product-overlay">
+                            <span class="view-details">Ver Detalles</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Anillo de Oro con Diamantes</h3>
+                        <p class="product-description">Elegante anillo de oro 18k con diamantes brillantes</p>
+                        <div class="product-footer">
+                            <span class="product-price">$1,299</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card" data-product-id="necklace-silver">
+                    <div class="product-image-wrapper">
+                        <img src="public/assets/colgante_plata.jpg" alt="Collar de Plata con Dije" class="product-image">
+                        <div class="product-overlay">
+                            <span class="view-details">Ver Detalles</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Collar de Plata con Dije</h3>
+                        <p class="product-description">Hermoso collar de plata 925 con piedra preciosa</p>
+                        <div class="product-footer">
+                            <span class="product-price">$899</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card" data-product-id="bracelet-gold">
+                    <div class="product-image-wrapper">
+                        <img src="public/assets/anillo_plata.jpg" alt="Pulsera de Oro con Diamantes" class="product-image">
+                        <div class="product-overlay">
+                            <span class="view-details">Ver Detalles</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pulsera de Oro con Diamantes</h3>
+                        <p class="product-description">Delicada pulsera de oro con pequeños diamantes</p>
+                        <div class="product-footer">
+                            <span class="product-price">$1,099</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="product-card" data-product-id="earrings-pearl">
+                    <div class="product-image-wrapper">
+                        <img src="public/assets/aros_oro.jpg" alt="Aretes de Perlas con Oro" class="product-image">
+                        <div class="product-overlay">
+                            <span class="view-details">Ver Detalles</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Aretes de Perlas con Oro</h3>
+                        <p class="product-description">Elegantes aretes de perlas con engaste de oro</p>
+                        <div class="product-footer">
+                            <span class="product-price">$749</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="product-card" data-product-id="ring-rosegold">
+                    <div class="product-image-wrapper">
+                        <img src="public/assets/anillo_oro2.jpg" alt="Anillo de Compromiso Oro Rosa" class="product-image">
+                        <div class="product-overlay">
+                            <span class="view-details">Ver Detalles</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Anillo de Compromiso Oro Rosa</h3>
+                        <p class="product-description">Lujoso anillo de compromiso en oro rosa con diamante central</p>
+                        <div class="product-footer">
+                            <span class="product-price">$2,499</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="product-card" data-product-id="bracelet-silver">
+                    <div class="product-image-wrapper">
+                        <img src="public/assets/pulcera_plata.jpg" alt="Pulsera de Plata con Dijes" class="product-image">
+                        <div class="product-overlay">
+                            <span class="view-details">Ver Detalles</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pulsera de Plata con Dijes</h3>
+                        <p class="product-description">Moderna pulsera de plata con dijes personalizables</p>
+                        <div class="product-footer">
+                            <span class="product-price">$649</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Modal de Detalles del Producto -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeProductModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalProductImage" src="" alt="Producto">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProductName"></h2>
+                    <p class="modal-price" id="modalProductPrice"></p>
+                    <p class="modal-description" id="modalProductDescription"></p>
+                    
+                    <div class="modal-specifications">
+                        <h3><i class="fas fa-gem"></i> Especificaciones Técnicas:</h3>
+                        <div class="specs-grid" id="modalSpecs"></div>
+                    </div>
+                    
+                    <div class="quantity-selector">
+                        <label for="quantity">Cantidad:</label>
+                        <div class="quantity-controls">
+                            <button class="qty-btn" onclick="decreaseQuantity()">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" id="quantity" value="1" min="1" max="10" readonly>
+                            <button class="qty-btn" onclick="increaseQuantity()">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button class="btn-add-cart" onclick="addToCartFromModal()">
+                            <i class="fas fa-cart-plus"></i> Agregar al Carrito
+                        </button>
+                        <button class="btn-buy-now" onclick="buyNow()">
+                            <i class="fab fa-whatsapp"></i> Comprar Ahora
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal del Carrito -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2><i class="fas fa-shopping-cart"></i> Carrito de Compras</h2>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: <span id="cartTotal">$0</span></h3>
+            </div>
+            <div class="cart-actions">
+                <button class="btn-checkout" onclick="checkout()">
+                    <i class="fab fa-whatsapp"></i> Enviar Pedido por WhatsApp
+                </button>
+                <button class="btn-clear-cart" onclick="clearCart()">
+                    <i class="fas fa-trash"></i> Vaciar Carrito
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiénes Somos Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Quiénes Somos</h2>
+                    <p class="about-description">
+                        En <strong>Joyería Elegante</strong>, nos dedicamos a crear piezas únicas que capturan la esencia de momentos especiales. 
+                        Con más de 20 años de experiencia en el arte de la joyería fina, cada pieza es cuidadosamente seleccionada 
+                        y diseñada para reflejar elegancia, calidad y distinción.
+                    </p>
+                    <p class="about-description">
+                        Nuestro compromiso es ofrecer joyas excepcionales que perduren en el tiempo, 
+                        combinando técnicas tradicionales con diseños contemporáneos. Cada cliente es único, 
+                        y nos esforzamos por encontrar la pieza perfecta que cuente su historia.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-gem"></i>
+                            <span>Calidad Premium</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certificación Garantizada</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <span>Diseños Exclusivos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación Section -->
+    <section class="location-section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Ubicación</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Av. Principal 123, Centro Comercial Elegance<br>Santiago, Chile</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+56 9 3893 4201</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horario</h3>
+                            <p>Lunes a Viernes: 10:00 - 20:00<br>Sábados: 10:00 - 18:00<br>Domingos: Cerrado</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c1a2aeafb5a0a2b5ae81abaeb8a4b3a8a0a4ada4a6a0afb5a4efa2ad">[email&#160;protected]</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.6267890123456!2d-70.6482!3d-33.4489!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDI2JzU2LjAiUyA3MMKwMzgnNTMuNSJX!5e0!3m2!1ses!2scl!4v1234567890123!5m2!1ses!2scl" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Joyería Elegante. Todos los derechos reservados.</p>
+            <p>Diseñado con <i class="fas fa-heart"></i> para momentos especiales</p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="./script.js"></script>
+</body>
+
+</html>
